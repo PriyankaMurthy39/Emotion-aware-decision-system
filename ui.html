@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ArvyaX Emotion Insight</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: #f1f5f9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 900px;
+      background: #111827;
+      border-radius: 16px;
+      padding: 30px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+    }
+
+    h1 {
+      margin-top: 0;
+      font-size: 28px;
+      text-align: center;
+      color: #38bdf8;
+    }
+
+    textarea {
+      width: 100%;
+      height: 120px;
+      border-radius: 10px;
+      border: none;
+      padding: 12px;
+      font-size: 15px;
+      resize: none;
+      margin-bottom: 15px;
+      background: #1f2937;
+      color: white;
+    }
+
+    .row {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 15px;
+    }
+
+    input {
+      flex: 1;
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      background: #1f2937;
+      color: white;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 10px;
+      background: #38bdf8;
+      color: #0f172a;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    button:hover {
+      background: #0ea5e9;
+    }
+
+    .results {
+      margin-top: 20px;
+      padding: 15px;
+      border-radius: 10px;
+      background: #020617;
+      display: none;
+    }
+
+    .label {
+      font-weight: bold;
+      color: #94a3b8;
+    }
+
+    .value {
+      margin-bottom: 8px;
+      font-size: 16px;
+    }
+
+    .message {
+      margin-top: 10px;
+      padding: 12px;
+      background: #1e40af;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🧠 ArvyaX Emotion Insight</h1>
+
+    <textarea id="journal" placeholder="Write how you feel today..."></textarea>
+
+    <div class="row">
+      <input type="number" id="sleep" placeholder="Sleep hours" />
+      <input type="number" id="stress" placeholder="Stress level (1-5)" />
+      <input type="number" id="energy" placeholder="Energy level (1-5)" />
+    </div>
+
+    <button onclick="predict()">Analyze Emotion</button>
+
+    <div class="results" id="results">
+      <div class="value"><span class="label">Emotion:</span> <span id="emotion"></span></div>
+      <div class="value"><span class="label">Intensity:</span> <span id="intensity"></span></div>
+      <div class="value"><span class="label">Recommended Action:</span> <span id="action"></span></div>
+      <div class="value"><span class="label">When:</span> <span id="when"></span></div>
+      <div class="message" id="message"></div>
+    </div>
+  </div>
+
+  <script>
+    async function predict() {
+      const data = {
+        journal_text: document.getElementById('journal').value,
+        sleep_hours: parseFloat(document.getElementById('sleep').value) || 6,
+        stress_level: parseFloat(document.getElementById('stress').value) || 3,
+        energy_level: parseFloat(document.getElementById('energy').value) || 3
+      };
+
+      const response = await fetch('http://127.0.0.1:5000/predict', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data)
+      });
+
+      const result = await response.json();
+
+      document.getElementById('emotion').innerText = result.predicted_state;
+      document.getElementById('intensity').innerText = result.predicted_intensity;
+      document.getElementById('action').innerText = result.what_to_do;
+      document.getElementById('when').innerText = result.when_to_do;
+      document.getElementById('message').innerText = result.support_message;
+
+      document.getElementById('results').style.display = 'block';
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+id,predicted_state,predicted_intensity,confidence,uncertain_flag,what_to_do,when_to_do,support_message
+10001,calm,1,0.2971233569453299,1,deep_work,now,A small step like deep_work can help you stay balanced.
+10002,restless,5,0.2682059324381107,1,light_planning,later_today,Your emotional intensity seems high. Consider starting with light_planning right away.
+10003,focused,5,0.287607577137665,1,box_breathing,now,Your emotional intensity seems high. Consider starting with box_breathing right away.
+10004,focused,2,0.4947440205398544,1,light_planning,later_today,A small step like light_planning can help you stay balanced.
+10005,neutral,1,0.2696572963093136,1,grounding,within_15_min,A small step like grounding can help you stay balanced.
+10006,mixed,4,0.4960853155944757,1,movement,within_15_min,Your emotional intensity seems high. Consider starting with movement right away.
+10007,restless,5,0.569585507927854,0,light_planning,later_today,Your emotional intensity seems high. Consider starting with light_planning right away.
+10008,overwhelmed,3,0.3626139983435737,1,grounding,within_15_min,A small step like grounding can help you stay balanced.
+10009,restless,5,0.5132116740761051,0,box_breathing,now,Your emotional intensity seems high. Consider starting with box_breathing right away.
+10010,overwhelmed,5,0.4485532764180462,1,sleep,tonight,Your emotional intensity seems high. Consider starting with sleep right away.
+10011,overwhelmed,4,0.42525683936266084,1,light_planning,later_today,Your emotional intensity seems high. Consider starting with light_planning right away.
+10012,calm,1,0.21791179190101212,1,light_planning,later_today,A small step like light_planning can help you stay balanced.
+10013,mixed,1,0.27209564133297864,1,movement,within_15_min,A small step like movement can help you stay balanced.
+10014,focused,3,0.33251731761525527,1,grounding,within_15_min,A small step like grounding can help you stay balanced.
+10015,calm,3,0.27654265163349984,1,deep_work,now,A small step like deep_work can help you stay balanced.
+10016,neutral,3,0.36930590964859744,1,movement,within_15_min,A small step like movement can help you stay balanced.
+10017,mixed,5,0.5470062858071243,0,light_planning,later_today,Your emotional intensity seems high. Consider starting with light_planning right away.
+10018,mixed,1,0.6306965709267495,0,grounding,within_15_min,A small step like grounding can help you stay balanced.
+10019,focused,2,0.4821305474408239,1,deep_work,now,A small step like deep_work can help you stay balanced.
+10020,mixed,4,0.3154646596295066,1,light_planning,later_today,Your emotional intensity seems high. Consider starting with light_planning right away.
+10021,overwhelmed,5,0.28845088378400624,1,box_breathing,now,Your emotional intensity seems high. Consider starting with box_breathing right away.
+10022,calm,2,0.48479856639758945,1,deep_work,now,A small step like deep_work can help you stay balanced.
+10023,neutral,4,0.4982900891160196,1,box_breathing,now,Your emotional intensity seems high. Consider starting with box_breathing right away.
+10024,neutral,4,0.3516176986880182,1,box_breathing,now,Your emotional intensity seems high. Consider starting with box_breathing right away.
+10025,neutral,1,0.2273098311402115,1,grounding,within_15_min,A small step like grounding can help you stay balanced.
+10026,overwhelmed,1,0.47012954585713296,1,movement,within_15_min,A small step like movement can help you stay balanced.
+10027,mixed,5,0.36708656795854955,1,light_planning,later_today,Your emotional intensity seems high. Consider starting with light_planning right away.
+10028,mixed,3,0.2817894211842817,1,light_planning,later_today,A small step like light_planning can help you stay balanced.
+10029,overwhelmed,1,0.4811537450631975,1,grounding,within_15_min,A small step like grounding can help you stay balanced.
+10030,mixed,1,0.37754553479121167,1,light_planning,later_today,A small step like light_planning can help you stay balanced.
+10031,focused,4,0.3599189315329789,1,light_planning,later_today,Your emotional intensity seems high. Consider starting with light_planning right away.
+10032,mixed,3,0.2171934963912256,1,grounding,within_15_min,A small step like grounding can help you stay balanced.
+10033,overwhelmed,1,0.6310692903751092,0,grounding,within_15_min,A small step like grounding can help you stay balanced.
+10034,neutral,5,0.49463725697396016,1,box_breathing,now,Your emotional intensity seems high. Consider starting with box_breathing right away.
+10035,focused,4,0.6769411927010753,0,deep_work,now,Your emotional intensity seems high. Consider starting with deep_work right away.
+10036,restless,4,0.5202738425069906,0,box_breathing,now,Your emotional intensity seems high. Consider starting with box_breathing right away.
+10037,focused,2,0.2144178453422432,1,grounding,within_15_min,A small step like grounding can help you stay balanced.
+10038,focused,2,0.36969775364438395,1,deep_work,now,A small step like deep_work can help you stay balanced.
+10039,mixed,1,0.6023781362681703,0,grounding,within_15_min,A small step like grounding can help you stay balanced.
+10040,mixed,1,0.361475620661388,1,light_planning,later_today,A small step like light_planning can help you stay balanced.
+10041,overwhelmed,4,0.5756349466568592,0,movement,within_15_min,Your emotional intensity seems high. Consider starting with movement right away.
+10042,neutral,3,0.2582771307065792,1,light_planning,later_today,A small step like light_planning can help you stay balanced.
+10043,calm,5,0.37892695345344324,1,deep_work,now,Your emotional intensity seems high. Consider starting with deep_work right away.
+10044,focused,1,0.47427947011306515,1,deep_work,now,A small step like deep_work can help you stay balanced.
+10045,restless,5,0.39032953028593315,1,light_planning,later_today,Your emotional intensity seems high. Consider starting with light_planning right away.
+10046,focused,2,0.5210314086466791,0,deep_work,now,A small step like deep_work can help you stay balanced.
+10047,focused,4,0.3442278763960631,1,deep_work,now,Your emotional intensity seems high. Consider starting with deep_work right away.
+10048,calm,4,0.3531954416156035,1,deep_work,now,Your emotional intensity seems high. Consider starting with deep_work right away.
+10049,restless,3,0.25433226416525123,1,sleep,tonight,A small step like sleep can help you stay balanced.
+10050,restless,4,0.5086387781380816,0,box_breathing,now,Your emotional intensity seems high. Consider starting with box_breathing right away.
+10051,calm,3,0.4599583459427787,1,deep_work,now,A small step like deep_work can help you stay balanced.
+10052,restless,3,0.4307451425779804,1,movement,within_15_min,A small step like movement can help you stay balanced.
+10053,calm,2,0.37281464986886215,1,light_planning,later_today,A small step like light_planning can help you stay balanced.
+10054,restless,3,0.29965111164535785,1,movement,within_15_min,A small step like movement can help you stay balanced.
+10055,mixed,5,0.6517363303145906,0,sleep,tonight,Your emotional intensity seems high. Consider starting with sleep right away.
+10056,focused,4,0.5786776827528536,0,deep_work,now,Your emotional intensity seems high. Consider starting with deep_work right away.
+10057,overwhelmed,5,0.32564369029855755,1,light_planning,later_today,Your emotional intensity seems high. Consider starting with light_planning right away.
+10058,overwhelmed,4,0.3949065097319977,1,movement,within_15_min,Your emotional intensity seems high. Consider starting with movement right away.
+10059,mixed,3,0.456450347153603,1,grounding,within_15_min,A small step like grounding can help you stay balanced.
+10060,neutral,5,0.22808400346138075,1,light_planning,later_today,Your emotional intensity seems high. Consider starting with light_planning right away.
+10061,neutral,5,0.274702181804098,1,sleep,tonight,Your emotional intensity seems high. Consider starting with sleep right away.
+10062,calm,5,0.3031411723382093,1,box_breathing,now,Your emotional intensity seems high. Consider starting with box_breathing right away.
+10063,restless,3,0.2555261052164129,1,light_planning,later_today,A small step like light_planning can help you stay balanced.
+10064,neutral,1,0.5673948127840186,0,light_planning,later_today,A small step like light_planning can help you stay balanced.
+10065,neutral,5,0.5892663808918001,0,movement,within_15_min,Your emotional intensity seems high. Consider starting with movement right away.
+10066,restless,1,0.4278474238971157,1,light_planning,later_today,A small step like light_planning can help you stay balanced.
+10067,restless,5,0.4018324785436918,1,light_planning,later_today,Your emotional intensity seems high. Consider starting with light_planning right away.
+10068,overwhelmed,3,0.5930926742569129,0,grounding,within_15_min,A small step like grounding can help you stay balanced.
+10069,neutral,3,0.32139456356081614,1,movement,within_15_min,A small step like movement can help you stay balanced.
+10070,restless,1,0.39997342211451714,1,grounding,within_15_min,A small step like grounding can help you stay balanced.
+10071,mixed,1,0.361305107944557,1,grounding,within_15_min,A small step like grounding can help you stay balanced.
+10072,neutral,4,0.30972581981826924,1,box_breathing,now,Your emotional intensity seems high. Consider starting with box_breathing right away.
+10073,restless,4,0.446779432914503,1,box_breathing,now,Your emotional intensity seems high. Consider starting with box_breathing right away.
+10074,mixed,1,0.5149998065976616,0,grounding,within_15_min,A small step like grounding can help you stay balanced.
+10075,restless,1,0.31439808357168286,1,grounding,within_15_min,A small step like grounding can help you stay balanced.
+10076,mixed,3,0.6712657871067129,0,grounding,within_15_min,A small step like grounding can help you stay balanced.
+10077,neutral,2,0.5267971369853742,0,light_planning,later_today,A small step like light_planning can help you stay balanced.
+10078,restless,5,0.45236536986413234,1,movement,within_15_min,Your emotional intensity seems high. Consider starting with movement right away.
+10079,restless,4,0.5493022751332086,0,light_planning,later_today,Your emotional intensity seems high. Consider starting with light_planning right away.
+10080,calm,4,0.3943279920248077,1,deep_work,now,Your emotional intensity seems high. Consider starting with deep_work right away.
+10081,restless,4,0.631642538528758,0,box_breathing,now,Your emotional intensity seems high. Consider starting with box_breathing right away.
+10082,focused,5,0.2411326104132563,1,deep_work,now,Your emotional intensity seems high. Consider starting with deep_work right away.
+10083,neutral,1,0.28135608614617147,1,movement,within_15_min,A small step like movement can help you stay balanced.
+10084,overwhelmed,3,0.5608536251894287,0,grounding,within_15_min,A small step like grounding can help you stay balanced.
+10085,focused,1,0.3836256934027056,1,light_planning,later_today,A small step like light_planning can help you stay balanced.
+10086,neutral,4,0.5758765777034238,0,box_breathing,now,Your emotional intensity seems high. Consider starting with box_breathing right away.
+10087,mixed,2,0.4381020604718547,1,sleep,tonight,A small step like sleep can help you stay balanced.
+10088,neutral,5,0.35284905520381915,1,movement,within_15_min,Your emotional intensity seems high. Consider starting with movement right away.
+10089,calm,5,0.3634836889878736,1,light_planning,later_today,Your emotional intensity seems high. Consider starting with light_planning right away.
+10090,mixed,3,0.5298186556231611,0,movement,within_15_min,A small step like movement can help you stay balanced.
+10091,neutral,2,0.5536844541317265,0,grounding,within_15_min,A small step like grounding can help you stay balanced.
+10092,overwhelmed,4,0.32390324373006435,1,movement,within_15_min,Your emotional intensity seems high. Consider starting with movement right away.
+10093,mixed,5,0.5434088688895503,0,light_planning,later_today,Your emotional intensity seems high. Consider starting with light_planning right away.
+10094,focused,4,0.2457738405487656,1,box_breathing,now,Your emotional intensity seems high. Consider starting with box_breathing right away.
+10095,overwhelmed,3,0.37674873471866555,1,sleep,tonight,A small step like sleep can help you stay balanced.
+10096,mixed,3,0.31099189706691527,1,light_planning,later_today,A small step like light_planning can help you stay balanced.
+10097,mixed,4,0.2982495020179782,1,movement,within_15_min,Your emotional intensity seems high. Consider starting with movement right away.
+10098,overwhelmed,5,0.3318797757122876,1,box_breathing,now,Your emotional intensity seems high. Consider starting with box_breathing right away.
+10099,mixed,4,0.3238035886179246,1,box_breathing,now,Your emotional intensity seems high. Consider starting with box_breathing right away.
+10100,mixed,5,0.503438080132172,0,box_breathing,now,Your emotional intensity seems high. Consider starting with box_breathing right away.
+10101,calm,4,0.28660458530512517,1,light_planning,later_today,Your emotional intensity seems high. Consider starting with light_planning right away.
+10102,overwhelmed,2,0.5588742334795529,0,movement,within_15_min,A small step like movement can help you stay balanced.
+10103,restless,4,0.3859995665348698,1,box_breathing,now,Your emotional intensity seems high. Consider starting with box_breathing right away.
+10104,mixed,2,0.296102708830482,1,grounding,within_15_min,A small step like grounding can help you stay balanced.
+10105,calm,1,0.23355789984449646,1,light_planning,later_today,A small step like light_planning can help you stay balanced.
+10106,neutral,2,0.4711228513184036,1,movement,within_15_min,A small step like movement can help you stay balanced.
+10107,overwhelmed,2,0.33456902173747344,1,light_planning,later_today,A small step like light_planning can help you stay balanced.
+10108,mixed,1,0.3493273796598771,1,light_planning,later_today,A small step like light_planning can help you stay balanced.
+10109,neutral,1,0.30361936588501226,1,grounding,within_15_min,A small step like grounding can help you stay balanced.
+10110,neutral,1,0.24468317055457162,1,grounding,within_15_min,A small step like grounding can help you stay balanced.
+10111,mixed,5,0.59645085079149,0,light_planning,later_today,Your emotional intensity seems high. Consider starting with light_planning right away.
+10112,mixed,2,0.5106843329155493,0,light_planning,later_today,A small step like light_planning can help you stay balanced.
+10113,calm,3,0.49987800979776864,1,grounding,within_15_min,A small step like grounding can help you stay balanced.
+10114,neutral,2,0.2760627706815484,1,grounding,within_15_min,A small step like grounding can help you stay balanced.
+10115,calm,3,0.44878841228902266,1,grounding,within_15_min,A small step like grounding can help you stay balanced.
+10116,overwhelmed,3,0.6378627178176667,0,sleep,tonight,A small step like sleep can help you stay balanced.
+10117,neutral,5,0.26748504482663876,1,light_planning,later_today,Your emotional intensity seems high. Consider starting with light_planning right away.
+10118,focused,5,0.5227765825533676,0,deep_work,now,Your emotional intensity seems high. Consider starting with deep_work right away.
+10119,mixed,4,0.36942943849739873,1,box_breathing,now,Your emotional intensity seems high. Consider starting with box_breathing right away.
+10120,restless,5,0.46923677302190947,1,box_breathing,now,Your emotional intensity seems high. Consider starting with box_breathing right away.
